@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submil Feedback</title>
+    <link rel ="stylesheet" href ="style.css">
+    
+</head>
+
+<body>
+    <header>
+        <nav>
+             <ul>
+                <li><a href="index.html"><button>Home</button></a></li>
+                <li><a href="profile.html"><button>Profile</button></a></li>
+                <li><a href="courses.html"><button>courses</button></a></li>
+                <li><a href="gradestatable.html"><button>grades</button></a></li>
+                <li><a href="feedback.html"><button>feedback</button></a></li>
+                <li><a href="contact.html"><button>contact me</button></a></li>
+            </ul>
+            <h1>Submit Feedback</h1>
+    </header>
+
+    <main>
+        <form action="#" method="post">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Your Name" required><br>
+           
+             <lable for="email">Email:</lable><br> 
+            <input type="email" id="name" name="name" placeholder="Your Email" required><br>
+
+             <label>Rate Us:</label><br>
+            <input type="radio" name="rate" value="good">Good
+            <input type="radio" name="rate" value="average">Average
+            <input type="radio" name="rate" value="poor">Poor<br><br>
+
+            Like: 
+            <input type="checkbox">Design
+            <input type="checkbox">Content<br>
+
+            <label for="type">Feedback Type:</label><br>
+            <select id="type" name="type">
+                <option value="general">General</option>
+                <option value="course">Course Related</option>
+                <option value="website">Website Experience</option>
+            </select><br>
+
+            <label for="feedback">Feedback:</label><br>
+            <textarea id="feedback" name="feedback" rows="5" placeholder="Write your feedback here" required></textarea><br>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Student Portal | Feedback Page</p>
+    </footer>
+</body>
+
+</html>
+    
+
+    
